@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>For you, my love</title>
+<meta name="claude:search" content="A romantic year-end thank-you page for a girlfriend, with a love letter, a folded card with love letters that opens the page, falling roses and hearts, a photo memory gallery, short love quotes, 3D greeting cards that open on tap and a button that reveals reasons to be grateful. White and rose red colors with handwritten headings.">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Lora:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="rain" aria-hidden="true"></div>
+<div id="pop" role="dialog" aria-modal="true" aria-labelledby="msg" hidden>
+<div class="sticker" aria-hidden="true"><span id="big"></span><i>😘</i><i>💋</i><i>😚</i><i>💋</i><i>❤️</i></div>
+<p id="msg"></p>
+<button class="back">Back to my letters</button>
+</div>
+<div id="memories" hidden>
+<button class="back">← Back to my letters</button>
+<h2>My best memories</h2>
+<figure><img alt="Us standing close in a hug under the trees" src="images/photo1.jpg"><figcaption>With you close to my heart, the whole world can wait.</figcaption></figure>
+<figure><img alt="Her head resting on my shoulder" src="images/photo2.jpg"><figcaption>Your head on my shoulder is my favourite place for it to be.</figcaption></figure>
+<figure><img alt="Sitting close together on a bench" src="images/photo3.jpg"><figcaption>Being this close to you is where my heart feels calm.</figcaption></figure>
+<figure><img alt="Our hands resting together" src="images/photo4.jpg"><figcaption>Your hand on mine, and I never want time to move.</figcaption></figure>
+<button class="back">Back to my letters</button>
+</div>
+<div id="intro">
+<div id="fold">
+<div class="paper" inert>
+<h2>You’ve got love mail</h2>
+<p>Open letter one by one 💕</p>
+<button class="mail">💌 To my peace</button>
+<button class="mail">🌹 To my best memory</button>
+<button class="mail">😘 A kiss for you</button>
+<button class="mail">🧸 A hug from me</button>
+</div>
+<div id="front" role="button" tabindex="0">
+<div class="face">💝<br>For my love<br><small>Tap to unfold</small></div>
+<div class="face note"><p>My love,</p><p>I’ve mailed some letters to you for this new year. 💌</p><p>Open them one by one.</p><p>Forever yours ❤️</p></div>
+</div>
+</div>
+</div>
+<main hidden>
+<p style="margin:0;padding-top:1rem"><button class="back">← Back to my letters</button></p>
+<header>
+<h1>Thank you, my love</h1>
+<p>Before this year ends, there is something I want you to know.</p>
+</header>
+
+<section class="letter">
+<p>My love,</p>
+<p>This year is almost over, and when I look back, every beautiful memory has you in it. Thank you for staying with me. You gave me the world’s best memories.</p>
+<p>You gave me all your love, loyalty and care. You gave me happiness, and you gave me peace.</p>
+<p>I found my peace in your arms. When I rest in your lap, I feel so free from all my tensions, as if the whole noisy world has gone quiet and nothing can trouble me.</p>
+<p>Thank you for being my safe place. I want to make you feel just as loved, this year and in all the years to come.</p>
+<p class="sign">Forever yours</p>
+</section>
+
+<h2>Little things my heart says</h2>
+<blockquote>In your arms, even my worries forget my name.</blockquote>
+<blockquote>Your lap is my favourite place on earth.</blockquote>
+<blockquote>I looked for peace everywhere, and then you hugged me.</blockquote>
+<blockquote>Of all my memories, the best ones have your smile in them.</blockquote>
+<blockquote>Home isn’t a place for me. It’s you.</blockquote>
+
+<section>
+<h2>Cards for you</h2>
+<p class="center">Tap a card to open it.</p>
+<button class="card3d" aria-pressed="false"><span class="inside">Thank you for every memory. This year was beautiful because you were in it.</span><span class="cover"><b>♥</b>For our memories</span></button>
+<button class="card3d" aria-pressed="false"><span class="inside">When you hold me, my tensions melt away. You are my peace.</span><span class="cover"><b>❀</b>For my peace</span></button>
+<button class="card3d" aria-pressed="false"><span class="inside">Happy New Year, sweetheart. I want to make many more memories with you.</span><span class="cover"><b>✦</b>For our new year</span></button>
+</section>
+
+<section class="center">
+<h2>Why I’m grateful for you</h2>
+<p id="why" aria-live="polite">Tap the button, sweetheart.</p>
+<button id="btn">Tell me one</button>
+</section>
+
+<h2>Happy New Year, my love</h2>
+<p class="center">Stay with me for the next one too? ♥</p>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

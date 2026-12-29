@@ -1,0 +1,70 @@
+:root{box-sizing:border-box;color-scheme:light;--bg:#ffffff;--ink:#4a0f1f;--rose:#c4103f;--card:#fff1f4;--glow:#ffd6df;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.08rem/1.8 Lora,Georgia,serif}
+main{max-width:26rem;margin:auto;padding:0 1.3rem 4rem}
+header{text-align:center;padding:5rem 0 3rem;background:radial-gradient(closest-side,var(--glow),transparent)}
+h1,h2,.sign{font-family:'Dancing Script',cursive;color:var(--rose);line-height:1.2}
+h1{font-size:clamp(2.8rem,12vw,4.6rem);margin:0}
+h2{font-size:2.1rem;text-align:center;margin:3.5rem 0 1rem}
+.letter{background:var(--card);padding:1.8rem;border-radius:4px 40px 4px 40px}
+.sign{font-size:1.9rem;text-align:right;margin:0}
+blockquote{margin:1.6rem 0;text-align:center;font-style:italic;font-size:1.2rem}
+blockquote::after{content:"♥";display:block;color:var(--rose);font-style:normal}
+.center{text-align:center}
+button{font:inherit;background:var(--rose);color:var(--bg);border:0;border-radius:99px;padding:.8rem 1.8rem;cursor:pointer}
+button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+#why{min-height:4rem;font-size:1.25rem}
+.card3d{display:block;width:min(100%,17rem);height:13rem;margin:1.8rem auto;padding:0;position:relative;perspective:900px;background:none;color:var(--ink);border-radius:12px;text-align:center}
+.inside,.cover{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:1rem;border-radius:12px;border:2px solid var(--rose)}
+.inside{background:var(--card);box-shadow:0 18px 28px rgba(80,20,60,.3)}
+.cover{background:var(--rose);color:var(--bg);font:600 1.8rem 'Dancing Script',cursive;transform-origin:left;transition:transform .9s;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.cover b{font-size:3rem;line-height:1.2}
+.card3d[aria-pressed="true"] .cover{transform:rotateY(-155deg)}
+main,#intro{position:relative;z-index:1}
+[hidden]{display:none!important}
+#intro{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:1rem;overflow:hidden}
+#fold{position:relative;width:min(100%,20rem);height:min(34rem,90vh);min-height:29rem;perspective:1400px}
+.paper,#front{position:absolute;inset:0;border:3px double var(--rose);border-radius:14px;box-shadow:0 20px 40px rgba(150,0,40,.25)}
+.paper{background:var(--card);overflow:hidden;padding:1rem;text-align:center}
+.paper>:not(.rain){position:relative;z-index:1}
+.paper h2{margin:0 0 .5rem}
+.mail{display:block;width:100%;margin:.65rem 0;background:var(--bg);color:var(--ink);border:2px solid var(--rose);border-radius:10px;padding:.6rem}
+#front{z-index:2;border-radius:14px;background:var(--rose);color:#fff;font:600 2.3rem/1.4 'Dancing Script',cursive;transform-origin:left;transition:transform 1.2s,opacity .5s .7s,visibility 0s 1.2s;padding:1rem}
+#fold.open #front{transform:rotateY(-160deg);opacity:0;visibility:hidden}
+#pop{position:fixed;inset:0;z-index:5;overflow:auto;background:transparent;display:flex;flex-direction:column;align-items:center;justify-content:safe center;gap:.8rem;padding:1.5rem;text-align:center}
+.sticker{position:relative;width:16rem;height:15rem;flex:none}
+#big{display:block;font-size:10rem;line-height:15rem;animation:hug 1.8s ease-in-out infinite}
+.sticker i{position:absolute;left:45%;top:40%;font-size:2.2rem;font-style:normal;opacity:0;animation:kiss 2.5s ease-out infinite}
+.sticker i:nth-of-type(1){--x:-7rem;--y:-5rem}
+.sticker i:nth-of-type(2){--x:7rem;--y:-6rem;animation-delay:.5s}
+.sticker i:nth-of-type(3){--x:7rem;--y:3rem;animation-delay:1s}
+.sticker i:nth-of-type(4){--x:-7rem;--y:3rem;animation-delay:1.5s}
+.sticker i:nth-of-type(5){--x:0rem;--y:-8rem;animation-delay:2s}
+@keyframes kiss{20%{opacity:1}to{transform:translate(var(--x),var(--y)) scale(1.4);opacity:0}}
+@keyframes hug{50%{transform:scale(1.3)}}
+@media (prefers-reduced-motion:reduce){#big,.sticker i{animation:none}}
+#fold{width:min(100%,27rem);transform:translateX(-25%);transition:transform 1.2s}
+#fold.open{transform:none}
+.paper,#front{left:50%}
+.paper{padding:.8rem .5rem;border-radius:0 14px 14px 0}
+.paper h2{font-size:1.5rem}
+.paper p{font-size:.85rem;line-height:1.4;margin:0 0 .5rem}
+#front{padding:0;border:0;background:none;box-shadow:none;cursor:pointer;transform-style:preserve-3d;-webkit-transform-style:preserve-3d;transition:transform 1.2s}
+#fold.open #front{transform:rotateY(-180deg);opacity:1;visibility:visible;cursor:default}
+.face{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:.8rem;text-align:center;background:var(--rose);border:3px double #fff;border-radius:0 14px 14px 0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.note{transform:rotateY(180deg);background:#fff;color:var(--ink);border:3px double var(--rose);border-radius:14px 0 0 14px;font-size:1.45rem;line-height:1.3}
+.note p{margin:.5rem 0}
+.mail{position:relative;height:5.2rem;max-width:11rem;margin:.6rem auto;padding:0 .2rem .3rem;display:flex;align-items:flex-end;justify-content:center;border-radius:6px;font-size:.75rem;line-height:1.2;box-shadow:0 6px 10px rgba(150,0,40,.22);background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' preserveAspectRatio='none'%3E%3Cpath d='M0 0L50 36L100 0Z' fill='%23ffd6df' stroke='%23c4103f'/%3E%3Cpath d='M0 60L38 27M100 60L62 27' stroke='%23c4103f' fill='none'/%3E%3C/svg%3E") center/100% 100%}
+.mail::after{content:"♥";position:absolute;left:50%;top:58%;transform:translate(-50%,-50%);width:1.6rem;height:1.6rem;line-height:1.6rem;border-radius:50%;background:var(--rose);color:#fff}
+@media (prefers-reduced-motion:reduce){#fold,#front{transition:none}}
+.rain{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+body>.rain{position:fixed}
+body>.rain{z-index:0}
+#memories{position:relative;z-index:1;max-width:26rem;margin:auto;padding:1rem 1rem 3rem;text-align:center}
+figure{margin:1.5rem 0;padding:.6rem .6rem 1rem;background:var(--card);border:2px solid var(--rose);border-radius:14px}
+figure img{display:block;width:100%;height:auto;border-radius:8px}
+figcaption{font-style:italic;margin-top:.8rem}
+#memories button{margin:.3rem}
+.rain i{position:absolute;top:-3rem;font-style:normal;opacity:.55;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.cover,#front{transition:none}.rain{display:none}}
